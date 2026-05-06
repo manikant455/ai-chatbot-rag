@@ -79,25 +79,26 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 Open http://localhost:8000/docs
 
 Docker
-bash
 docker-compose up --build
+
 📚 API Endpoints
 Method	Endpoint	Description
 POST	/api/v1/upload	Upload document
 POST	/api/v1/chat	Ask questions
 GET	/api/v1/health	Health check
+
 Usage
 1. Upload Document:
 
-bash
 curl -X POST http://localhost:8000/api/v1/upload \
   -F "file=@document.pdf"
+
 2. Ask Questions:
 
-bash
 curl -X POST http://localhost:8000/api/v1/chat \
   -H "Content-Type: application/json" \
   -d '{"question": "What is this document about?"}'
+
 3. Using Swagger UI:
 
 Open http://localhost:8000/docs
@@ -107,8 +108,8 @@ Upload file via /api/v1/upload
 Chat via /api/v1/chat
 
 ⚙️ Configuration
-env
 OPENAI_API_KEY=sk-your-key-here
+
 👤 Author
 Manikant
 
